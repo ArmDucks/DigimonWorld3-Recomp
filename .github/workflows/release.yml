@@ -130,6 +130,8 @@ jobs:
       - uses: ilammy/msvc-dev-cmd@v1
         with:
           arch: x64
+      - uses: ./.github/actions/setup-clang-windows
+
       - name: Fetch glslang
         shell: pwsh
         run: |
